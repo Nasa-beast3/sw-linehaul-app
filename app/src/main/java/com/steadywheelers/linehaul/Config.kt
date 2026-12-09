@@ -13,7 +13,7 @@ package com.steadywheelers.linehaul
  * Deploy > Manage deployments screen before building, and replace it here
  * if it's changed.
  */
-const val WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyggd2FOq-_1vC2lMLv81SneDiJ9BRSMhGwxhbTPveDtW6-6a3OJGA4BIR0qQsMwUu5/exec"
+const val WEB_APP_URL = "https://linehaul.anisonshop.com/"
 
 // How often the background service fetches and reports location while a
 // driver is logged in — independent of, and in addition to, the app's own
