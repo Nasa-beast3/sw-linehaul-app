@@ -11,8 +11,8 @@ android {
         applicationId "com.steadywheelers.linehaul"
         minSdk 24
         targetSdk 34
-        versionCode 5
-        versionName "1.4"
+        versionCode 6
+        versionName "1.5"
     }
 
     // THE FIX for "driver has to uninstall before every update": Android

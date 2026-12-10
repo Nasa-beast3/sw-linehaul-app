@@ -17,9 +17,9 @@ const val WEB_APP_URL = "https://linehaul.anisonshop.com/"
 
 // How often the background service fetches and reports location while a
 // driver is logged in — independent of, and in addition to, the app's own
-// in-browser hourly ping. Minutes. 15 is a reasonable default for real-time
+// in-browser hourly ping. Minutes. 5 minutes for near-real-time
 // tracking without being excessive; change freely.
-const val LOCATION_PING_INTERVAL_MINUTES = 15L
+const val LOCATION_PING_INTERVAL_MINUTES = 5L
 
 const val PREFS_NAME = "line_haul_prefs"
 const val PREF_DRIVER_NAME = "driver_name"
